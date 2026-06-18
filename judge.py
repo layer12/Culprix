@@ -28,7 +28,7 @@ def judge_all_at_once(trace):
     client = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
     response = client.messages.create(
         model="claude-sonnet-4-6",
-        max_tokens=8,
+        max_tokens=64,
         temperature=0,
         messages=[{"role": "user", "content": prompt}],
     )
