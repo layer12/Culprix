@@ -40,6 +40,11 @@ def save_cache(cache):
         json.dump(cache, f, indent=2)
 
 
+def save_full_results(summary):
+    with open("results_naive_allatonce.json", "w") as f:
+        json.dump(summary, f, indent=2)
+
+
 def load_traces(n):
     """
     Load the first n traces from the Who&When parquet files, downloading
@@ -102,6 +107,8 @@ def run_batch(n):
             f,
             indent=2,
         )
+
+    save_full_results(summary)
 
     return summary
 

@@ -1,0 +1,1637 @@
+{
+  "n_traces": 181,
+  "step_accuracy": 0.3812,
+  "agent_accuracy": 0.3923,
+  "random_baseline": 0.0948,
+  "per_trace": [
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 7,
+      "mistake_step": 3,
+      "predicted_agent": "Eateries_Expert",
+      "mistake_agent": "DataVerification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 0,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "WebServing_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Probability_Expert",
+      "mistake_agent": "Probability_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 0,
+      "predicted_agent": "ResultVerification_Expert",
+      "mistake_agent": "YouTubeDownload_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 4,
+      "mistake_step": 5,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "PythonProgramming_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 1,
+      "mistake_step": 2,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "ProblemSolving_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.125,
+      "predicted_step": 4,
+      "mistake_step": 0,
+      "predicted_agent": "VerificationExpert",
+      "mistake_agent": "Geometry_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Tizin_Translation_Expert",
+      "mistake_agent": "Tizin_Translation_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 4,
+      "mistake_step": 1,
+      "predicted_agent": "Narration_Expert",
+      "mistake_agent": "Narration_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.2,
+      "predicted_step": 1,
+      "mistake_step": 0,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "TextExtraction_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 8,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "AnimalBehavior_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 3,
+      "predicted_agent": "Paintball_Expert",
+      "mistake_agent": "Paintball_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 4,
+      "predicted_agent": "CelestialPhysics_Expert",
+      "mistake_agent": "Marathon_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.125,
+      "predicted_step": 5,
+      "mistake_step": 1,
+      "predicted_agent": "Literary_Analysis_Expert",
+      "mistake_agent": "Literary_Analysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": "ScientificPaperAnalysis_Expert",
+      "mistake_agent": "ScientificPaperAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 8,
+      "mistake_step": 8,
+      "predicted_agent": "DataAnalysis_Expert",
+      "mistake_agent": "DataAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": "AcademicPublication_Expert",
+      "mistake_agent": "AcademicPublication_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 3,
+      "predicted_agent": "BingAPI_Expert",
+      "mistake_agent": "BingAPI_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 4,
+      "mistake_step": 5,
+      "predicted_agent": "RecyclingRate_Expert",
+      "mistake_agent": "Validation_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 4,
+      "predicted_agent": "MarineBiology_Expert",
+      "mistake_agent": "Statistics_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 1,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Statistics_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 2,
+      "mistake_step": 3,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Cubing_Expert",
+      "mistake_agent": "Cubing_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 3,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "DataAnalysis_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 395,
+      "mistake_step": 2,
+      "predicted_agent": null,
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 9,
+      "mistake_step": 5,
+      "predicted_agent": "Baseball_Expert",
+      "mistake_agent": "Validation_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 2,
+      "mistake_step": 0,
+      "predicted_agent": "Lyrics_Expert",
+      "mistake_agent": "Lyrics_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Filmography_Expert",
+      "mistake_agent": "Filmography_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 3,
+      "mistake_step": 1,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Mesopotamian_Number_Systems_Expert",
+      "mistake_agent": "Mesopotamian_Number_Systems_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": "Validation_Expert",
+      "mistake_agent": "Validation_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 9,
+      "mistake_step": 1,
+      "predicted_agent": "Grocery_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "PythonDebugging_Expert",
+      "mistake_agent": "PythonDebugging_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 5,
+      "predicted_agent": "NYC_Local_Expert",
+      "mistake_agent": "MartialArts_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 6,
+      "mistake_step": 7,
+      "predicted_agent": "ChessRules_Expert",
+      "mistake_agent": "Chess_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 7,
+      "mistake_step": 7,
+      "predicted_agent": "Reviews_Expert",
+      "mistake_agent": "Reviews_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.125,
+      "predicted_step": 3,
+      "mistake_step": 6,
+      "predicted_agent": "Fitness_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 3,
+      "mistake_step": 3,
+      "predicted_agent": "WomenInComputerScienceHistory_Expert",
+      "mistake_agent": "WomenInComputerScienceHistory_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 1,
+      "predicted_agent": "DataExtraction_Expert",
+      "mistake_agent": "DataExtraction_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "FinancialData_Expert",
+      "mistake_agent": "FinancialData_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 1,
+      "mistake_step": 4,
+      "predicted_agent": "VideoContentAnalysis_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 2,
+      "mistake_step": 3,
+      "predicted_agent": "TranscriptionVerification_Expert",
+      "mistake_agent": "Culinary_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 3,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 1,
+      "mistake_step": 8,
+      "predicted_agent": "Validation_Expert",
+      "mistake_agent": "Validation_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 3,
+      "mistake_step": 1,
+      "predicted_agent": "MiddleEasternHistory_Expert",
+      "mistake_agent": "BiblicalScholar_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "PythonDebugging_Expert",
+      "mistake_agent": "PythonDebugging_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 1,
+      "predicted_agent": "MarioKart8Deluxe_Expert",
+      "mistake_agent": "DataVerification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "PythonDebugging_Expert",
+      "mistake_agent": "PythonDebugging_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 4,
+      "predicted_agent": "Statistics_Expert",
+      "mistake_agent": "HistoricalWeatherData_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 3,
+      "mistake_step": 0,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "Excel_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 3,
+      "mistake_step": 6,
+      "predicted_agent": "WebServing_Expert",
+      "mistake_agent": "BenAndJerrysFlavors_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 2,
+      "mistake_step": 4,
+      "predicted_agent": "MovieProp_Expert",
+      "mistake_agent": "FilmCritic_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 2020,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "Research_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 4,
+      "mistake_step": 8,
+      "predicted_agent": "DataVerification_Expert",
+      "mistake_agent": "Corporate_Governance_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 9,
+      "mistake_step": 3,
+      "predicted_agent": "Financial_Expert",
+      "mistake_agent": "DataAnalysis_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 8,
+      "mistake_step": 6,
+      "predicted_agent": "InformationVerification_Expert",
+      "mistake_agent": "InformationVerification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Behavioral_Expert",
+      "mistake_agent": "Behavioral_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 1,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "VideoContentAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 2,
+      "mistake_step": 2,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 6,
+      "mistake_step": 0,
+      "predicted_agent": "Library_Database_Expert",
+      "mistake_agent": "Library_Database_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 5,
+      "predicted_agent": "Federico_Lauria_Expert",
+      "mistake_agent": "Federico_Lauria_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 8,
+      "mistake_step": 8,
+      "predicted_agent": "DataVerification_Expert",
+      "mistake_agent": "DataVerification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.2,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.2,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.2,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "PublicationData_Expert",
+      "mistake_agent": "PublicationData_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "SpeciesSightingsData_Expert",
+      "mistake_agent": "SpeciesSightingsData_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 5,
+      "mistake_step": 1,
+      "predicted_agent": "VideoContentAnalysis_Expert",
+      "mistake_agent": "VideoContentAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "VideoAnalysis_Expert",
+      "mistake_agent": "VideoAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "PythonDebugging_Expert",
+      "mistake_agent": "PythonDebugging_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.125,
+      "predicted_step": 6,
+      "mistake_step": 6,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 8,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 6,
+      "predicted_agent": "Geometry_Expert",
+      "mistake_agent": "Geometry_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "DataAnalysis_Expert",
+      "mistake_agent": "DataAnalysis_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 2,
+      "mistake_step": 4,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "ModelEvaluation_Interpretation_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 2,
+      "mistake_step": 8,
+      "predicted_agent": "API_Expert",
+      "mistake_agent": "API_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 9,
+      "mistake_step": 1,
+      "predicted_agent": "Whitney_Collection_Expert",
+      "mistake_agent": "MilitaryHistory_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 8,
+      "predicted_agent": "DOI_Expert",
+      "mistake_agent": "InformationExtraction_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 9,
+      "mistake_step": 1,
+      "predicted_agent": "GraphicDesign_Expert",
+      "mistake_agent": "WebDevelopment_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 7,
+      "mistake_step": 4,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "ArtHistory_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 2,
+      "mistake_step": 0,
+      "predicted_agent": "VerificationExpert",
+      "mistake_agent": "ISBNCheckDigit_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 3,
+      "mistake_step": 3,
+      "predicted_agent": "WebServing_Expert",
+      "mistake_agent": "WebServing_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.125,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": "CorporateHistory_IPOs_MondayCom_Expert",
+      "mistake_agent": "CorporateHistory_IPOs_MondayCom_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 2,
+      "mistake_step": 8,
+      "predicted_agent": "Data_Analysis_Expert",
+      "mistake_agent": "Blu-Ray_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 3,
+      "mistake_step": 3,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Music_Critic_Expert",
+      "mistake_agent": "Music_Critic_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.125,
+      "predicted_step": 4,
+      "mistake_step": 4,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.125,
+      "predicted_step": 4,
+      "mistake_step": 4,
+      "predicted_agent": "Locomotive_Expert",
+      "mistake_agent": "Locomotive_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": "MusicTheory_Expert",
+      "mistake_agent": "MusicTheory_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 4,
+      "mistake_step": 4,
+      "predicted_agent": "AlgorithmDesign_Expert",
+      "mistake_agent": "AlgorithmDesign_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Data_Collection_Expert",
+      "mistake_agent": "Data_Collection_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "PythonDebugging_Expert",
+      "mistake_agent": "PythonDebugging_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 1,
+      "predicted_agent": "DataVerification_Expert",
+      "mistake_agent": "DataExtraction_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.125,
+      "predicted_step": 2,
+      "mistake_step": 2,
+      "predicted_agent": "Tickets_Pricing_Expert",
+      "mistake_agent": "Tickets_Pricing_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 7,
+      "mistake_step": 7,
+      "predicted_agent": "Poetry_Expert",
+      "mistake_agent": "Poetry_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 0,
+      "predicted_agent": "Debugging_Expert",
+      "mistake_agent": "JSON_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 2,
+      "mistake_step": 2,
+      "predicted_agent": "Polish_TV_Series_Expert",
+      "mistake_agent": "Polish_TV_Series_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.125,
+      "predicted_step": 2,
+      "mistake_step": 2,
+      "predicted_agent": "HawaiiRealEstate_Expert",
+      "mistake_agent": "HawaiiRealEstate_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.125,
+      "predicted_step": 5876,
+      "mistake_step": 0,
+      "predicted_agent": null,
+      "mistake_agent": "PythonDebugging_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 1,
+      "predicted_agent": "WaybackMachine_Expert",
+      "mistake_agent": "WaybackMachine_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Debugging_Expert",
+      "mistake_agent": "Debugging_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Data_Retrieval_Expert",
+      "mistake_agent": "Data_Retrieval_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 9,
+      "mistake_step": 5,
+      "predicted_agent": "ResearchFunding_Expert",
+      "mistake_agent": "WebServing_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 7,
+      "mistake_step": 2,
+      "predicted_agent": "Ali_Khan_Shows_and_New_Mexican_Cuisine_Expert",
+      "mistake_agent": "Culinary_Awards_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "DataAnalysis_Expert",
+      "mistake_agent": "DataAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 6,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Boggle_Board_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": "Clinical_Trial_Data_Analysis_Expert",
+      "mistake_agent": "Clinical_Trial_Data_Analysis_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 6,
+      "mistake_step": 9,
+      "predicted_agent": "Computer_terminal",
+      "mistake_agent": "Neurology_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 8,
+      "mistake_step": 8,
+      "predicted_agent": "Vegan_Food_Expert",
+      "mistake_agent": "Vegan_Food_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 7,
+      "mistake_step": 2,
+      "predicted_agent": "WikipediaHistory_Expert",
+      "mistake_agent": "WikipediaHistory_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 6,
+      "mistake_step": 5,
+      "predicted_agent": "Geography_Expert",
+      "mistake_agent": "DataVerification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 1,
+      "mistake_step": 3,
+      "predicted_agent": "Gaming_Awards_Expert",
+      "mistake_agent": "DataVerification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 5,
+      "mistake_step": 1,
+      "predicted_agent": "AquaticEcosystems_InvasiveSpecies_Expert",
+      "mistake_agent": "GIS_DataAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 7,
+      "mistake_step": 7,
+      "predicted_agent": "DataAnalysis_Expert",
+      "mistake_agent": "DataAnalysis_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 0,
+      "predicted_agent": "Debugging_Problem_Solving_Expert",
+      "mistake_agent": "Debugging_Problem_Solving_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.16666666666666666,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 2,
+      "mistake_step": 2,
+      "predicted_agent": "Movie_Expert",
+      "mistake_agent": "Movie_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 8,
+      "mistake_step": 4,
+      "predicted_agent": "Verification_Expert",
+      "mistake_agent": "MerriamWebsterWordOfTheDay_Historian_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.14285714285714285,
+      "predicted_step": 3,
+      "mistake_step": 2,
+      "predicted_agent": "Literature_Expert",
+      "mistake_agent": "Research_Expert"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": true,
+      "random_baseline": 0.2,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": "GameTheory_Expert",
+      "mistake_agent": "GameTheory_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": true,
+      "random_baseline": 0.1,
+      "predicted_step": 0,
+      "mistake_step": 8,
+      "predicted_agent": "WebServing_Expert",
+      "mistake_agent": "WebServing_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.014925373134328358,
+      "predicted_step": 47,
+      "mistake_step": 3,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.01098901098901099,
+      "predicted_step": 2,
+      "mistake_step": 9,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.012048192771084338,
+      "predicted_step": 38,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.047619047619047616,
+      "predicted_step": 8,
+      "mistake_step": 15,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.058823529411764705,
+      "predicted_step": 9,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.125,
+      "predicted_step": 5,
+      "mistake_step": 5,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.04,
+      "predicted_step": 8,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.007751937984496124,
+      "predicted_step": 123,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.02702702702702703,
+      "predicted_step": 25,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.058823529411764705,
+      "predicted_step": 8,
+      "mistake_step": 16,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.01694915254237288,
+      "predicted_step": 2,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.04,
+      "predicted_step": 24,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.014925373134328358,
+      "predicted_step": 63,
+      "mistake_step": 51,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.022727272727272728,
+      "predicted_step": 43,
+      "mistake_step": 9,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.008130081300813009,
+      "predicted_step": 0,
+      "mistake_step": 5,
+      "predicted_agent": null,
+      "mistake_agent": "FileSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.030303030303030304,
+      "predicted_step": 16,
+      "mistake_step": 32,
+      "predicted_agent": null,
+      "mistake_agent": "FileSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.008264462809917356,
+      "predicted_step": 445000,
+      "mistake_step": 82,
+      "predicted_agent": null,
+      "mistake_agent": "Assistant"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.03125,
+      "predicted_step": 5,
+      "mistake_step": 9,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.0196078431372549,
+      "predicted_step": 50,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.034482758620689655,
+      "predicted_step": 0,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.008849557522123894,
+      "predicted_step": 2,
+      "mistake_step": 5,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.007692307692307693,
+      "predicted_step": 97,
+      "mistake_step": 24,
+      "predicted_agent": null,
+      "mistake_agent": "Websurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.007692307692307693,
+      "predicted_step": 1,
+      "mistake_step": 32,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.011627906976744186,
+      "predicted_step": 85,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.03125,
+      "predicted_step": 31,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.03571428571428571,
+      "predicted_step": 22,
+      "mistake_step": 51,
+      "predicted_agent": null,
+      "mistake_agent": "Assistant"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.05,
+      "predicted_step": 12,
+      "mistake_step": 16,
+      "predicted_agent": null,
+      "mistake_agent": "Assistant"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.047619047619047616,
+      "predicted_step": 20,
+      "mistake_step": 20,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.08333333333333333,
+      "predicted_step": 9,
+      "mistake_step": 6,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.2,
+      "predicted_step": 1,
+      "mistake_step": 1,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.0625,
+      "predicted_step": 12,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.2,
+      "predicted_step": 4,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.05,
+      "predicted_step": 18,
+      "mistake_step": 18,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.1111111111111111,
+      "predicted_step": 8,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.008064516129032258,
+      "predicted_step": 1,
+      "mistake_step": 39,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.018867924528301886,
+      "predicted_step": 1,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "Websurfer"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.047619047619047616,
+      "predicted_step": 4,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.07692307692307693,
+      "predicted_step": 12,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.010752688172043012,
+      "predicted_step": 92,
+      "mistake_step": 32,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.2,
+      "predicted_step": 4,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.007751937984496124,
+      "predicted_step": 8,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.041666666666666664,
+      "predicted_step": 16,
+      "mistake_step": 4,
+      "predicted_agent": null,
+      "mistake_agent": "FileSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.03225806451612903,
+      "predicted_step": 28,
+      "mistake_step": 16,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.019230769230769232,
+      "predicted_step": 0,
+      "mistake_step": 3,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.058823529411764705,
+      "predicted_step": 2,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.025,
+      "predicted_step": 36,
+      "mistake_step": 18,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.03125,
+      "predicted_step": 0,
+      "mistake_step": 14,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": true,
+      "agent_correct": false,
+      "random_baseline": 0.0625,
+      "predicted_step": 12,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "Assistant"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.03125,
+      "predicted_step": 16,
+      "mistake_step": 29,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.007751937984496124,
+      "predicted_step": 128,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.05263157894736842,
+      "predicted_step": 15,
+      "mistake_step": 24,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.05,
+      "predicted_step": 16,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.02040816326530612,
+      "predicted_step": 48,
+      "mistake_step": 30,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.014492753623188406,
+      "predicted_step": 2,
+      "mistake_step": 50,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.009433962264150943,
+      "predicted_step": 6,
+      "mistake_step": 22,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.013513513513513514,
+      "predicted_step": 1,
+      "mistake_step": 8,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.010526315789473684,
+      "predicted_step": 88,
+      "mistake_step": 25,
+      "predicted_agent": null,
+      "mistake_agent": "Orchestrator"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.022727272727272728,
+      "predicted_step": 0,
+      "mistake_step": 12,
+      "predicted_agent": null,
+      "mistake_agent": "WebSurfer"
+    }
+  ]
+}
