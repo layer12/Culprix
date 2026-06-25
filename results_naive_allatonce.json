@@ -1,8 +1,8 @@
 {
-  "n_traces": 181,
-  "step_accuracy": 0.3812,
-  "agent_accuracy": 0.3923,
-  "random_baseline": 0.0948,
+  "n_traces": 179,
+  "step_accuracy": 0.3743,
+  "agent_accuracy": 0.3966,
+  "random_baseline": 0.0957,
   "per_trace": [
     {
       "step_correct": true,
@@ -51,11 +51,11 @@
     },
     {
       "step_correct": false,
-      "agent_correct": false,
+      "agent_correct": true,
       "random_baseline": 0.1,
-      "predicted_step": 4,
+      "predicted_step": 2,
       "mistake_step": 5,
-      "predicted_agent": "Verification_Expert",
+      "predicted_agent": "PythonProgramming_Expert",
       "mistake_agent": "PythonProgramming_Expert"
     },
     {
@@ -224,9 +224,9 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.1,
-      "predicted_step": 6,
+      "predicted_step": 21,
       "mistake_step": 3,
-      "predicted_agent": "Computer_terminal",
+      "predicted_agent": null,
       "mistake_agent": "DataAnalysis_Expert"
     },
     {
@@ -458,7 +458,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.16666666666666666,
-      "predicted_step": 3,
+      "predicted_step": 1,
       "mistake_step": 0,
       "predicted_agent": "Computer_terminal",
       "mistake_agent": "Excel_Expert"
@@ -482,21 +482,21 @@
       "mistake_agent": "FilmCritic_Expert"
     },
     {
-      "step_correct": false,
-      "agent_correct": false,
+      "step_correct": true,
+      "agent_correct": true,
       "random_baseline": 0.1,
-      "predicted_step": 2020,
+      "predicted_step": 8,
       "mistake_step": 8,
-      "predicted_agent": null,
+      "predicted_agent": "Research_Expert",
       "mistake_agent": "Research_Expert"
     },
     {
-      "step_correct": false,
-      "agent_correct": false,
+      "step_correct": true,
+      "agent_correct": true,
       "random_baseline": 0.1,
-      "predicted_step": 4,
+      "predicted_step": 8,
       "mistake_step": 8,
-      "predicted_agent": "DataVerification_Expert",
+      "predicted_agent": "Corporate_Governance_Expert",
       "mistake_agent": "Corporate_Governance_Expert"
     },
     {
@@ -510,11 +510,11 @@
     },
     {
       "step_correct": false,
-      "agent_correct": true,
+      "agent_correct": false,
       "random_baseline": 0.1,
-      "predicted_step": 8,
+      "predicted_step": 5,
       "mistake_step": 6,
-      "predicted_agent": "InformationVerification_Expert",
+      "predicted_agent": "Computer_terminal",
       "mistake_agent": "InformationVerification_Expert"
     },
     {
@@ -626,10 +626,10 @@
       "mistake_agent": "VideoAnalysis_Expert"
     },
     {
-      "step_correct": true,
+      "step_correct": false,
       "agent_correct": true,
       "random_baseline": 0.1,
-      "predicted_step": 0,
+      "predicted_step": 4,
       "mistake_step": 0,
       "predicted_agent": "PythonDebugging_Expert",
       "mistake_agent": "PythonDebugging_Expert"
@@ -642,6 +642,15 @@
       "mistake_step": 6,
       "predicted_agent": "Verification_Expert",
       "mistake_agent": "Verification_Expert"
+    },
+    {
+      "step_correct": false,
+      "agent_correct": false,
+      "random_baseline": 0.1,
+      "predicted_step": 8,
+      "mistake_step": 2,
+      "predicted_agent": "DataExtraction_Expert",
+      "mistake_agent": "Validation_Expert"
     },
     {
       "step_correct": false,
@@ -671,21 +680,21 @@
       "mistake_agent": "Verification_Expert"
     },
     {
-      "step_correct": true,
-      "agent_correct": true,
+      "step_correct": false,
+      "agent_correct": false,
       "random_baseline": 0.16666666666666666,
-      "predicted_step": 0,
+      "predicted_step": 1,
       "mistake_step": 0,
-      "predicted_agent": "DataAnalysis_Expert",
+      "predicted_agent": "Verification_Expert",
       "mistake_agent": "DataAnalysis_Expert"
     },
     {
-      "step_correct": false,
-      "agent_correct": false,
+      "step_correct": true,
+      "agent_correct": true,
       "random_baseline": 0.1,
-      "predicted_step": 2,
+      "predicted_step": 4,
       "mistake_step": 4,
-      "predicted_agent": "Computer_terminal",
+      "predicted_agent": "ModelEvaluation_Interpretation_Expert",
       "mistake_agent": "ModelEvaluation_Interpretation_Expert"
     },
     {
@@ -797,12 +806,12 @@
       "mistake_agent": "Verification_Expert"
     },
     {
-      "step_correct": true,
-      "agent_correct": true,
+      "step_correct": false,
+      "agent_correct": false,
       "random_baseline": 0.125,
-      "predicted_step": 4,
+      "predicted_step": 60,
       "mistake_step": 4,
-      "predicted_agent": "Locomotive_Expert",
+      "predicted_agent": null,
       "mistake_agent": "Locomotive_Expert"
     },
     {
@@ -923,10 +932,10 @@
       "mistake_agent": "Debugging_Expert"
     },
     {
-      "step_correct": true,
+      "step_correct": false,
       "agent_correct": true,
       "random_baseline": 0.1,
-      "predicted_step": 1,
+      "predicted_step": 7,
       "mistake_step": 1,
       "predicted_agent": "Data_Retrieval_Expert",
       "mistake_agent": "Data_Retrieval_Expert"
@@ -942,11 +951,11 @@
     },
     {
       "step_correct": false,
-      "agent_correct": false,
+      "agent_correct": true,
       "random_baseline": 0.1,
-      "predicted_step": 7,
+      "predicted_step": 9,
       "mistake_step": 2,
-      "predicted_agent": "Ali_Khan_Shows_and_New_Mexican_Cuisine_Expert",
+      "predicted_agent": "Culinary_Awards_Expert",
       "mistake_agent": "Culinary_Awards_Expert"
     },
     {
@@ -968,12 +977,12 @@
       "mistake_agent": "Verification_Expert"
     },
     {
-      "step_correct": true,
+      "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.1,
-      "predicted_step": 6,
+      "predicted_step": 1,
       "mistake_step": 6,
-      "predicted_agent": "Verification_Expert",
+      "predicted_agent": "Dictionary_Expert",
       "mistake_agent": "Boggle_Board_Expert"
     },
     {
@@ -989,7 +998,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.1,
-      "predicted_step": 6,
+      "predicted_step": 2,
       "mistake_step": 9,
       "predicted_agent": "Computer_terminal",
       "mistake_agent": "Neurology_Expert"
@@ -1067,12 +1076,12 @@
       "mistake_agent": "Verification_Expert"
     },
     {
-      "step_correct": true,
-      "agent_correct": true,
+      "step_correct": false,
+      "agent_correct": false,
       "random_baseline": 0.1,
-      "predicted_step": 2,
+      "predicted_step": 4,
       "mistake_step": 2,
-      "predicted_agent": "Movie_Expert",
+      "predicted_agent": "Computer_terminal",
       "mistake_agent": "Movie_Expert"
     },
     {
@@ -1104,15 +1113,6 @@
     },
     {
       "step_correct": false,
-      "agent_correct": true,
-      "random_baseline": 0.1,
-      "predicted_step": 0,
-      "mistake_step": 8,
-      "predicted_agent": "WebServing_Expert",
-      "mistake_agent": "WebServing_Expert"
-    },
-    {
-      "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.014925373134328358,
       "predicted_step": 47,
@@ -1133,7 +1133,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.012048192771084338,
-      "predicted_step": 38,
+      "predicted_step": 20,
       "mistake_step": 8,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"
@@ -1205,7 +1205,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.01694915254237288,
-      "predicted_step": 2,
+      "predicted_step": 1,
       "mistake_step": 4,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"
@@ -1232,7 +1232,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.022727272727272728,
-      "predicted_step": 43,
+      "predicted_step": 0,
       "mistake_step": 9,
       "predicted_agent": null,
       "mistake_agent": "Orchestrator"
@@ -1277,7 +1277,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.0196078431372549,
-      "predicted_step": 50,
+      "predicted_step": 35,
       "mistake_step": 4,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"
@@ -1286,17 +1286,8 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.034482758620689655,
-      "predicted_step": 0,
+      "predicted_step": 7,
       "mistake_step": 12,
-      "predicted_agent": null,
-      "mistake_agent": "WebSurfer"
-    },
-    {
-      "step_correct": false,
-      "agent_correct": false,
-      "random_baseline": 0.008849557522123894,
-      "predicted_step": 2,
-      "mistake_step": 5,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"
     },
@@ -1313,7 +1304,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.007692307692307693,
-      "predicted_step": 1,
+      "predicted_step": 0,
       "mistake_step": 32,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"
@@ -1484,7 +1475,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.041666666666666664,
-      "predicted_step": 16,
+      "predicted_step": 23,
       "mistake_step": 4,
       "predicted_agent": null,
       "mistake_agent": "FileSurfer"
@@ -1497,15 +1488,6 @@
       "mistake_step": 16,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"
-    },
-    {
-      "step_correct": false,
-      "agent_correct": false,
-      "random_baseline": 0.019230769230769232,
-      "predicted_step": 0,
-      "mistake_step": 3,
-      "predicted_agent": null,
-      "mistake_agent": "Orchestrator"
     },
     {
       "step_correct": false,
@@ -1544,10 +1526,10 @@
       "mistake_agent": "Assistant"
     },
     {
-      "step_correct": false,
+      "step_correct": true,
       "agent_correct": false,
       "random_baseline": 0.03125,
-      "predicted_step": 16,
+      "predicted_step": 29,
       "mistake_step": 29,
       "predicted_agent": null,
       "mistake_agent": "Orchestrator"
@@ -1556,7 +1538,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.007751937984496124,
-      "predicted_step": 128,
+      "predicted_step": 1,
       "mistake_step": 8,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"
@@ -1601,7 +1583,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.009433962264150943,
-      "predicted_step": 6,
+      "predicted_step": 86,
       "mistake_step": 22,
       "predicted_agent": null,
       "mistake_agent": "Orchestrator"
@@ -1619,7 +1601,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.010526315789473684,
-      "predicted_step": 88,
+      "predicted_step": 4,
       "mistake_step": 25,
       "predicted_agent": null,
       "mistake_agent": "Orchestrator"
@@ -1628,7 +1610,7 @@
       "step_correct": false,
       "agent_correct": false,
       "random_baseline": 0.022727272727272728,
-      "predicted_step": 0,
+      "predicted_step": 2,
       "mistake_step": 12,
       "predicted_agent": null,
       "mistake_agent": "WebSurfer"

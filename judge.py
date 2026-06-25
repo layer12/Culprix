@@ -33,6 +33,9 @@ def judge_all_at_once(trace):
         messages=[{"role": "user", "content": prompt}],
     )
 
+    if not response.content:
+        raise ValueError(f"Empty response content (stop_reason={response.stop_reason!r})")
+
     text = response.content[0].text.strip()
     match = re.search(r"\d+", text)
     if not match:

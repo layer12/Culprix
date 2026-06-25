@@ -8,13 +8,13 @@ Culprix is a causal attribution engine: given a multi-agent conversation trace, 
 
 ## Benchmark Results
 
-Evaluated on the [Who&When benchmark](https://huggingface.co/datasets/Kevin355/Who_and_When) (Zhang et al., ICML 2025 Spotlight) — 179 of 184 labeled multi-agent failure traces.
+Evaluated on the [Who&When benchmark](https://huggingface.co/datasets/Kevin355/Who_and_When) (Zhang et al., ICML 2025 Spotlight) — 179 of 184 labeled multi-agent failure traces (5 skipped: 1 API refusal, 4 unparseable judge responses).
 
 | Method | Step Accuracy | Agent Accuracy |
 |---|---|---|
 | Random baseline | 9.6% | 9.6% |
 | Paper's naive ceiling (All-at-Once) | ~14.2% | ~53.5% |
-| **Culprix v0 (naive judge)** | **38.6%** | **39.7%** |
+| **Culprix v0 (naive judge)** | **37.4%** | **39.7%** |
 
 Step accuracy is the north-star metric: did the engine name the exact step that introduced the failure? Culprix v0 uses a single unengineered LLM judge call per trace. Phase 2 will add structured trace formatting, oracle/backtracking, and causal-reversibility checks.
 
@@ -40,4 +40,4 @@ python explore.py
 python run_batch.py --n 184
 ```
 
-Results are cached to `results_cache.json` after each API call — interrupted runs resume automatically. Summary is written to `latest_summary.json`.
+Results are cached to `results_cache.json` after each API call — interrupted runs resume automatically. Summary is written to `latest_summary.json`; the full per-trace breakdown for the complete 184-trace run is saved to `results_naive_allatonce.json`.

@@ -40,9 +40,14 @@ def save_cache(cache):
         json.dump(cache, f, indent=2)
 
 
-def save_full_results(summary):
-    with open("results_naive_allatonce.json", "w") as f:
+def save_full_results(summary, n):
+    if n >= 180:
+        path = "results_naive_allatonce.json"
+    else:
+        path = "debug_results.json"
+    with open(path, "w") as f:
         json.dump(summary, f, indent=2)
+    print(f"Full results written to {path}")
 
 
 def load_traces(n):
@@ -64,7 +69,11 @@ def load_traces(n):
     algo_df = pd.read_parquet(algo_path)
     hand_df = pd.read_parquet(hand_path)
     combined = pd.concat([algo_df, hand_df], ignore_index=True)
-    return combined.head(n).to_dict("records")
+    records = combined.head(n).to_dict("records")
+    for r in records:
+        if not isinstance(r["history"], list):
+            r["history"] = list(r["history"])
+    return records
 
 
 def run_batch(n):
@@ -108,7 +117,7 @@ def run_batch(n):
             indent=2,
         )
 
-    save_full_results(summary)
+    save_full_results(summary, n)
 
     return summary
 
